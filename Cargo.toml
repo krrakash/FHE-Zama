@@ -1,0 +1,18 @@
+[package]
+name = "fhsvm"
+version = "0.1.0"
+edition = "2021"
+authors = ["FHSVM Team"]
+description = "Core FHE types and operations for Solana Virtual Machine"
+license = "BSD-3-Clause-Clear"
+repository = "https://github.com/krrakash/FHE-Zama"
+keywords = ["fhe", "homomorphic-encryption", "solana", "svm", "blockchain", "privacy"]
+categories = ["cryptography", "web-programming"]
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+sha2 = "0.10"
+thiserror = "1.0"
+
+[dev-dependencies]
+criterion = "0.5"
